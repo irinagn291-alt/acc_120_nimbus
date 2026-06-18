@@ -1,0 +1,28 @@
+App Review Notes — Nimbus (com.nimbus.well)
+
+Thank you for reviewing Nimbus.
+
+Advertising
+Nimbus does not display advertisements and does not include ad monetization. The app does not use advertising SDKs.
+
+Analytics and third-party services
+The app may use network connectivity and standard analytics-related technologies solely for app configuration, attribution measurement, crash reporting, and product improvement. These tools are not used to serve ads or to require user registration.
+
+Login and accounts
+Nimbus does not require user registration, email login, social sign-in, or account creation. There is no user-facing login screen. All core features are available immediately after the brief first-launch setup.
+
+Firebase Anonymous Authentication
+If anonymous authentication is present in the build, it is used only as a technical identifier to support app functionality. It is not presented to users as a login system and does not gate access to features.
+
+Reviewer access
+No credentials are required. After installing the app, complete the short onboarding flow, then explore the five tabs: Home (daily overview), Train (workouts), Plans (training programs), Eat (nutrition), and Read (personal library). Open Settings from the menu on the Home tab.
+
+Guideline 2.1 — Information Needed
+
+Main purpose
+Nimbus is a calm, all-in-one wellness organizer for everyday training and healthy routines. It lets users log workouts and active sessions, build and follow training plans, track meals, macros, and water intake, record body metrics and personal goals, plan calendar events, and save books for ongoing learning. Information stays on the device unless the user chooses to export it.
+
+Intended audience
+Adults and young adults who want a gentle, private way to structure fitness, nutrition, and reading habits without social features or mandatory accounts. Suitable for beginners and intermediate users who value simplicity and offline use.
+
+We appreciate your time and are happy to provide any additional information needed to continue the review.

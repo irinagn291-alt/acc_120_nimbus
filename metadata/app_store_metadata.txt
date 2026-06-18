@@ -1,0 +1,144 @@
+=== APP STORE METADATA — Nimbus ===
+Bundle: com.nimbus.well
+Website: https://nimbus-well-app.pro
+Support: support@nimbus-well-app.pro
+Developer: [DEVELOPER NAME]
+
+--- 1. App Store Description ---
+
+Nimbus is a soft, cloud-light space to organize training, meals, and everyday wellness — without noise or accounts.
+
+Whether you are starting a new routine or keeping steady habits, Nimbus helps you log workouts, follow gentle training plans, track what you eat and drink, watch your goals, and save books worth reading. Everything lives on your phone first, so you stay in control.
+
+YOUR DAILY FLOW
+
+• Home — a calm snapshot of calories, goals, upcoming training, and reading
+• Train — browse and build workouts; log sessions with sets, reps, and effort
+• Plans — structured multi-week programs with flexible day planning
+• Eat — meal diary, macro overview, hydration, search or add foods manually
+• Read — discover books through Open Library; track status, ratings, and notes
+• Body metrics, personal goals, calendar, and clear progress analytics
+• Data export and import; offline-friendly with online search when connected
+
+Free to use. No ads. No subscription required.
+
+Nimbus is a personal organizer — not a medical device. Always consult professionals for health advice.
+
+--- 2. Promotional Text (max 170 characters) ---
+
+A gentle wellness hub for workouts, meal tracking, plans, and reading. Private, offline-first, no login.
+
+--- 3. Subtitle (max 30 characters) ---
+
+Wellness & Training Log
+
+--- 4. Keywords (max 100 characters) ---
+
+wellness,workout,meal,macro,calorie,hydration,planner,fitness,goals,body,habit,training,diary
+
+--- 5. Privacy Policy ---
+
+Last updated: [DATE]
+
+Introduction
+Nimbus (“we”, “our”, or “the app”) is provided by [DEVELOPER NAME]. This Privacy Policy describes how information is handled when you use Nimbus on iOS.
+
+Information We Collect
+• Wellness data you choose to enter (profile details, workouts, meals, water, goals, measurements, books, events) — stored on your device
+• Device and diagnostic information (device model, OS version, crash data) when analytics or crash reporting is active
+• Network activity when searching foods or books via third-party APIs, or when the app communicates with our servers for service operation
+• Optional notification identifiers if push features are enabled in a future version
+
+How We Use Information
+• To operate app features you request
+• To maintain and improve reliability and performance
+• To answer support inquiries
+
+Third-Party Services
+We may rely on third-party providers for analytics, attribution, crash reporting, and public book/food databases (Open Library, Open Food Facts). Each provider processes data under its own policy.
+
+Advertising and Tracking
+Nimbus does not display advertisements and does not use ad monetization SDKs. Analytics and attribution, if used, support product improvement only.
+
+Purchases and Subscriptions
+Nimbus is currently free with no in-app purchases or subscriptions.
+
+Authentication / Login
+Nimbus does not require registration or sign-in. Any internal anonymous identifiers are technical only and are not shown as a login experience.
+
+Data Sharing
+We do not sell personal information. We may share limited data with service providers who help operate the app, or when legally required.
+
+Data Retention
+User-entered data remains on your device until deleted or the app is removed. Server logs, if collected, are kept only as long as needed for operations.
+
+Children’s Privacy
+Nimbus is not intended for children under 13. We do not knowingly collect information from children.
+
+User Rights
+You may contact us to request information about data you have sent to support. Most data is local and can be erased by clearing app data or uninstalling.
+
+Security
+We apply reasonable safeguards. No system is completely secure.
+
+International Data Transfers
+Data may be processed in countries other than yours where our providers operate.
+
+Changes to This Policy
+We may revise this policy. Check the “Last updated” date for changes.
+
+Contact Us
+[DEVELOPER NAME]
+Email: support@nimbus-well-app.pro
+Website: https://nimbus-well-app.pro/contact-us
+
+--- 6. Terms of Use ---
+
+Last updated: [DATE]
+
+Acceptance of Terms
+By using Nimbus, you agree to these Terms. If you disagree, please do not use the app.
+
+Description of the Service
+Nimbus offers personal tools to record workouts, training plans, nutrition, hydration, goals, body measurements, calendar items, and reading lists for general wellness organization.
+
+Eligibility
+Users must meet the minimum age required in their region (typically 13+).
+
+User Accounts
+No account or login is required to use Nimbus.
+
+Subscriptions, Free Trials, and Payments
+Nimbus is currently provided free without in-app purchases.
+
+Acceptable Use
+You may not abuse the service, attempt unauthorized access, or use the app unlawfully.
+
+User Content
+You retain ownership of content you create in the app and are responsible for its accuracy.
+
+Intellectual Property
+Nimbus software, design, and trademarks belong to [DEVELOPER NAME] or licensors. Personal, non-commercial use is permitted under these Terms.
+
+Third-Party Services
+External APIs may supply food and book metadata. Your use may be subject to third-party terms.
+
+Disclaimer of Warranties
+Nimbus is provided “as is.” It does not provide medical, dietary, or coaching advice. Seek professional guidance for health decisions.
+
+Limitation of Liability
+[DEVELOPER NAME] is not liable for indirect or consequential damages to the extent permitted by law.
+
+Termination
+We may modify or discontinue the app. You may stop using Nimbus by uninstalling it.
+
+Changes to the Terms
+Updated Terms will apply when posted or when you continue using the app after notice.
+
+Governing Law
+These Terms are governed by the laws of [JURISDICTION].
+
+Contact Us
+[DEVELOPER NAME]
+Email: support@nimbus-well-app.pro
+Website: https://nimbus-well-app.pro/contact-us
